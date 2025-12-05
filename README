@@ -1,0 +1,20 @@
+Examen Práctico - Buscaminas POO
+
+ Integrantes
+- Israel Paucar	
+- Genesis Barragan
+
+ Descripción
+Juego de Buscaminas en consola implementado en Java utilizando arquitectura MVC.
+
+ Cómo ejecutar
+1. Clonar el repositorio.
+2. Importar en Eclipse como "Existing Java Project".
+3. Ejecutar la clase `examen.main.Main`.
+
+ Tecnologías
+* Java 21
+* Eclipse IDE
+ 
+ aqui se se muestra el codigo que se realizo para poder complir con las exigencias que se piede en el examen practico de Programacion Orientada a Objetos.
+ 

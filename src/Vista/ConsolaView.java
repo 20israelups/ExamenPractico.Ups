@@ -9,29 +9,36 @@ public class ConsolaView implements IVistaJuego {
 
     @Override
     public void mostrarTablero(Tablero tablero) {
-        System.out.println("   1 2 3 4 5 6 7 8 9 10");
+        System.out.println("\n   1 2 3 4 5 6 7 8 9 10"); 
         for (int i = 0; i < tablero.getFilas(); i++) {
-            System.out.print((char)('A' + i) + "  ");
+            System.out.print((char)('A' + i) + "  "); 
             for (int j = 0; j < tablero.getColumnas(); j++) {
                 Casilla c = tablero.getCasilla(i, j);
                 if (c.isDescubierta()) {
-                    System.out.print((c.isTieneMina() ? "X " : "V ") + "");
+                    if (c.isTieneMina()) {
+                        System.out.print("X "); 
+                    } else {
+                        int minas = c.getMinasAlrededor();
+                        
+                        System.out.print((minas > 0 ? minas : "V") + " "); 
+                    }
                 } else {
-                    System.out.print(". ");
+                    System.out.print(". "); 
                 }
             }
             System.out.println();
         }
+        System.out.println(); 
     }
 
     @Override
     public String pedirCoordenada() {
-        System.out.print("Ingrese coordenada (ej. A5): ");
+        System.out.print("Ingrese coordenada a descubrir (ej. A5): ");
         return scanner.next();
     }
 
     @Override
-    public void mostrarMensaje(String mensaje) { System.out.println("INFO: " + mensaje); }
+    public void mostrarMensaje(String mensaje) { System.out.println(">>> " + mensaje); }
     @Override
-    public void mostrarError(String error) { System.err.println("ERROR: " + error); }
+    public void mostrarError(String error) { System.err.println("!!! " + error); }
 }
