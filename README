@@ -10,7 +10,7 @@ Juego de Buscaminas en consola implementado en Java utilizando arquitectura MVC.
  Cómo ejecutar
 1. Clonar el repositorio.
 2. Importar en Eclipse como "Existing Java Project".
-3. Ejecutar la clase `examen.main.Main`.
+3. Ejecutar la clase `Main.Main`.
 
  Tecnologías
 * Java 21
